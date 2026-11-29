@@ -11,12 +11,15 @@ navbar:
   right:
   - text: Introduction Series
     menu: 
+      - text: "Start with R: Intro to R"
+        href: 0_start.html
       - text: "Tidyverse 1: Intro to Plotting"
         href: 202502_tidyverse1.html
       - text: "Tidyverse 2: Intro to Manipulation"
         href: 202502_tidyverse2.html
       - text: "Tidyverse 3: Creating a Reproducible Report"
         href: 202503_tidyverse3.html    
+
   - text: Contact Us!
     menu:
       - text: Contact Us! 
